@@ -1,0 +1,22 @@
+table, th, td{
+    border: 2px solid rgb(2, 15, 254);
+    border-collapse: collapse;
+    margin: auto;
+    text-align: center;
+}
+.green{
+    background-color: green;
+    color: white;
+}
+.red{
+    background-color: red;
+    color: white;
+}
+.black{
+    background-color: black;
+    color: white;
+}
+.yellow{
+    background-color: yellow;
+    color: black;
+}
